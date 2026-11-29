@@ -1,0 +1,19 @@
+version: 2.1
+
+jobs:
+  build:
+    docker: 
+      - image: cimg/node:26.13.1
+    steps:
+      - checkout
+      - run:
+          name: Hello World
+          command: echo "Hellow world from circleci demo"
+      - run:
+          name: Running some build
+          command: whoami
+
+workflows:
+  myfirstworkflow:
+    jobs:
+      - build
