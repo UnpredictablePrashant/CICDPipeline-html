@@ -12,6 +12,9 @@ jobs:
       - run:
           name: Running some build
           command: whoami
+      - run:
+          name: Using secrets
+          command: echo "My API key is $API_KEY"
 
 workflows:
   myfirstworkflow:
